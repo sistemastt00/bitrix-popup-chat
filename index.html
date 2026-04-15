@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <script src="https://api.bitrix24.com/api/v1/"></script>
+</head>
+<body>
+    <script>
+        BX24.init(function() {
+            
+            // Abre el LiveChat cuando se carga la app
+            BX24.openApplication(
+                {
+                    bx24_width: 800,
+                    bx24_height: 600,
+                    bx24_label: {
+                        text: '💬 Nuevo mensaje de cliente',
+                        bgColor: '#ff5752',
+                        color: '#ffffff'
+                    }
+                },
+                function() {
+                    console.log('Ventana cerrada');
+                }
+            );
+
+        });
+    </script>
+</body>
+</html>
